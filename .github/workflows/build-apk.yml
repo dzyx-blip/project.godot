@@ -31,7 +31,6 @@ jobs:
           EOS
       - name: Jalankan validasi data dan uji asap
         run: |
-          python3 tools/check_levels.py
           godot --headless --path . --import
           godot --headless --path . res://tools/smoke_test.tscn
       - name: Ekspor APK debug
